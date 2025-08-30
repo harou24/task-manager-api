@@ -1,0 +1,2 @@
+Admin hash: $2a$10$gM1/kqzO1pwu/cFI7r/lIeiFgjRSQfh8V0GkR/UA8hyNp4AHB.zUG
+Worker hash: $2a$10$FYzEFPjWKTzr/x9mVl0QEuDtalhF1b9qMIR.tRO0cqZSiBhxS.dw6
